@@ -2,8 +2,8 @@
   "id": "./",
   "name": "BankPrep — Prepare with Purpose",
   "short_name": "BankPrep",
-  "description": "An installable offline-friendly study companion.",
-  "start_url": "./",
+  "description": "Focused bank-exam study, tests, vocabulary, progress and offline practice.",
+  "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
   "display_override": [
