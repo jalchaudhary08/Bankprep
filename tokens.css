@@ -1,0 +1,21 @@
+:root{--bg:#F7F5EF;--surface:#FFFFFF;--surface-2:#EEF2EE;--brand:#0F3D2E;--brand-2:#1F5A46;--on-brand:#FFFFFF;--gold:#C9A24B;--gold-text:#8A6A1F;--text:#1C1F1D;--muted:#5B645F;--line:#E3E6E0;--success:#2E7D4F;--danger:#B3402F;--radius-lg:20px;--radius-md:14px;--radius-sm:10px;--shadow-1:0 1px 2px rgba(15,61,46,.06),0 4px 14px rgba(15,61,46,.06);--font:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color-scheme:light}
+html,body{background:var(--bg);color:var(--text);font-family:var(--font)}
+.card{border-radius:var(--radius-lg);box-shadow:var(--shadow-1);background:var(--surface);border-color:var(--line)}
+.muted,.small{color:var(--muted)}
+.xp{color:var(--gold-text);font-weight:700}
+.btn{border-radius:var(--radius-md)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1512;--surface:#16201B;--surface-2:#1D2A24;--brand:#7FD1A6;--brand-2:#5BB88A;--on-brand:#0E1512;--gold:#D9B25E;--gold-text:#D9B25E;--text:#EDEFEA;--muted:#A3ADA7;--line:#26332C;color-scheme:dark}}
+:root[data-theme="dark"],body.dark{--bg:#0E1512;--surface:#16201B;--surface-2:#1D2A24;--brand:#7FD1A6;--brand-2:#5BB88A;--on-brand:#0E1512;--gold:#D9B25E;--gold-text:#D9B25E;--text:#EDEFEA;--muted:#A3ADA7;--line:#26332C;color-scheme:dark}
+body.dark{background:var(--bg);color:var(--text)}
+body.dark .card{background:var(--surface);color:var(--text);border-color:var(--line)}
+body.dark .option,body.dark .input,body.dark .select,body.dark .btn.outline{background:var(--surface);color:var(--text);border-color:var(--line)}
+body.dark .answer,body.dark .flash,body.dark .tabs button{background:var(--surface-2);color:var(--text)}
+body.dark .tabs button.active{background:var(--brand);color:var(--on-brand)}
+body.dark .bottom{background:var(--surface)!important;border-color:var(--line)!important}
+body.dark .bottom button{color:var(--text)!important}
+body.dark .bottom button.active{background:var(--surface-2)!important;color:var(--brand)!important}
+body.dark .hero{background:#173b2e!important;color:#eaf4ee}
+body.dark .hero p{color:#d0e5d8}
+body.dark .subject-tile,body.dark .action-tile,body.dark .chapter-row{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--line)!important}
+body.dark .modal-sheet{background:var(--surface);color:var(--text)}
+body.dark .empty-state{background:var(--surface-2);border-color:var(--line)}
